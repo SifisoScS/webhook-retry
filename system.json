@@ -1,0 +1,27 @@
+{
+  "system": "messaging-tools",
+  "role": "module",
+  "related": [
+    "webhook-receiver",
+    "webhook-dispatcher",
+    "webhook-validator",
+    "webhook-router",
+    "webhook-transformer",
+    "webhook-replayer",
+    "webhook-queue",
+    "webhook-monitor"
+  ],
+  "quality": {
+    "typeSafety": 1,
+    "exportCompleteness": 0.7,
+    "documentationDensity": 1,
+    "testPresence": 1,
+    "overallScore": 0.91,
+    "passed": true,
+    "evaluatedAt": "2026-05-27T16:12:08.430Z"
+  },
+  "regressionReport": {
+    "regressionDetected": false,
+    "regressions": []
+  }
+}
